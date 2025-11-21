@@ -1,0 +1,36 @@
+# Project type: Android-only Flutter app
+ios/
+macos/
+linux/
+windows/
+web/
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+**/build/
+coverage/
+
+# Android build & machine-local files
+android/.gradle/
+android/local.properties
+android/app/*.keystore
+# Keep secrets out of git; CI/dev machines must provide this
+android/app/google-services.json
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# OS-generated junk
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
